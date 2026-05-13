@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokémon Guessing Game</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div class="game-card">
+      <div class="top-bar">
+        <div>
+          <p class="badge">Pokémon</p>
+          <h1>Guess the Pokémon</h1>
+          <p class="subtitle">Pick the correct English name from the options.</p>
+        </div>
+        <div class="score-panel">
+          <div class="score-box">
+            <span>SCORE</span>
+            <strong id="scoreValue">0</strong>
+          </div>
+          <div class="score-box">
+            <span>ROUND</span>
+            <strong id="roundValue">0</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="pokemon-card">
+        <div class="shadow-layer"></div>
+        <img id="pokemonImage" class="pokemon-image blur" src="" alt="Pokémon silhouette" />
+        <div class="pokemon-info">
+          <div class="hint">
+            <span>Type hint</span>
+            <strong id="typeHint">?</strong>
+          </div>
+          <div class="hint">
+            <span>Try 1 of</span>
+            <strong id="nameLength">?</strong>
+          </div>
+        </div>
+      </div>
+
+      <div id="optionsContainer" class="options-grid"></div>
+
+      <div class="controls">
+        <button id="skipButton" class="secondary" type="button">Skip</button>
+        <button id="revealButton" class="secondary" type="button">Reveal</button>
+      </div>
+
+      <div id="messageBox" class="message-box">Choose the correct option to start the first round.</div>
+
+      <footer class="footer">Powered by PokeAPI · Blur challenge · High score vibes</footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
